@@ -478,4 +478,12 @@ PRODUCT_PACKAGES += \
     init.qcom.sensors \
     init.qti.chg_policy \
     sensors.qti \
-    sscrpcd
+    sscrpcd \
+		libHalSuperSensorServer \
+    libSuperSensor \
+    libSuperSensorCPU \
+    libalCFR \
+    libmiai_deblur \
+    libmialgo_ie_capture \
+    libmialgoengine \
+    librelight_only
