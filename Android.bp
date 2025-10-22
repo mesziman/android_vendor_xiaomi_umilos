@@ -9,7 +9,7 @@ soong_namespace {
         "vendor/qcom/opensource/display",
         "vendor/xiaomi/sm8250-common",
         "hardware/qcom-caf/sm8250",
-        "vendor/xiaomi/camere",
+        "vendor/xiaomi/camera",
     ],
 }
 
